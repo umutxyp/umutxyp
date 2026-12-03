@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "51.9K",
+      "servers": "52.1K",
       "titles": "165K",
-      "downloads": "165,094",
-      "Shroudly downloads": "165K",
+      "downloads": "166,182",
+      "Shroudly downloads": "166K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -21,36 +21,36 @@
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "50.9K",
+      "Discord servers": "51K",
       "Discord users": "3.2M",
-      "Playing right now": "82"
+      "Playing right now": "88"
     },
     "sylon": {
-      "Discord servers": "983",
+      "Discord servers": "987",
       "Discord users": "521K",
       "Uptime": "99.9%"
     },
     "mcstat": {
-      "Servers tracked": "6,781",
+      "Servers tracked": "6,783",
       "Player records": "44.4K",
       "Skins archived": "126K",
       "Capes archived": "10.1K"
     },
     "justdiscord": {
-      "Server listings": "1,486",
+      "Server listings": "1,485",
       "Bot listings": "8,118",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "52.8K"
+      "Unique visitors": "58.9K"
     },
     "justanime": {
       "Anime and manga titles": "165K",
       "Character records": "183K",
-      "Airing schedule entries": "2,308"
+      "Airing schedule entries": "2,321"
     },
     "shroudly": {
-      "Downloads": "165,091",
-      "Running right now": "993",
-      "GitHub stars": "616"
+      "Downloads": "166,001",
+      "Running right now": "683",
+      "GitHub stars": "620"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -58,7 +58,7 @@
       "Languages": "30"
     },
     "github": {
-      "Stars": "3.3K",
+      "Stars": "3.4K",
       "Discord-Bot-Website stars": "330",
       "discordjs-14-slash-and-prefix-command-bot stars": "18",
       "discordJS-V14 stars": "58",
@@ -67,7 +67,7 @@
       "Personal-Website stars": "281",
       "Seo-Promt-Master stars": "605",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "616",
+      "Shroudly stars": "621",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142"
     }
