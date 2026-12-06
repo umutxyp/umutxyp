@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "52.3K",
+      "servers": "52.5K",
       "titles": "165K",
-      "downloads": "173,860",
-      "Shroudly downloads": "174K",
+      "downloads": "176,778",
+      "Shroudly downloads": "177K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -21,36 +21,36 @@
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "51.4K",
+      "Discord servers": "51.5K",
       "Discord users": "3.2M",
-      "Playing right now": "85"
+      "Playing right now": "81"
     },
     "sylon": {
-      "Discord servers": "984",
-      "Discord users": "524K",
+      "Discord servers": "987",
+      "Discord users": "525K",
       "Uptime": "99.9%"
     },
     "mcstat": {
-      "Servers tracked": "6,783",
+      "Servers tracked": "6,784",
       "Player records": "44.4K",
       "Skins archived": "127K",
       "Capes archived": "10.1K"
     },
     "justdiscord": {
-      "Server listings": "1,352",
-      "Bot listings": "4,773",
+      "Server listings": "1,349",
+      "Bot listings": "4,772",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "73.7K"
+      "Unique visitors": "78.6K"
     },
     "justanime": {
       "Anime and manga titles": "165K",
       "Character records": "183K",
-      "Airing schedule entries": "2,353"
+      "Airing schedule entries": "2,371"
     },
     "shroudly": {
-      "Downloads": "173,828",
-      "Running right now": "2,087",
-      "GitHub stars": "624"
+      "Downloads": "176,757",
+      "Running right now": "2,201",
+      "GitHub stars": "629"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -65,9 +65,9 @@
       "Framer-Potfolio-Website stars": "7",
       "MusicBot stars": "1.3K",
       "Personal-Website stars": "282",
-      "Seo-Promt-Master stars": "605",
+      "Seo-Promt-Master stars": "606",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "625",
+      "Shroudly stars": "629",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142"
     }
