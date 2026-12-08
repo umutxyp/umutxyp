@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "52.6K",
+      "servers": "52.7K",
       "titles": "165K",
-      "downloads": "179,161",
-      "Shroudly downloads": "179K",
+      "downloads": "184,394",
+      "Shroudly downloads": "184K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -21,17 +21,17 @@
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "51.6K",
+      "Discord servers": "51.7K",
       "Discord users": "3.3M",
-      "Playing right now": "77"
+      "Playing right now": "73"
     },
     "sylon": {
-      "Discord servers": "993",
-      "Discord users": "526K",
+      "Discord servers": "1,000",
+      "Discord users": "528K",
       "Uptime": "99.9%"
     },
     "mcstat": {
-      "Servers tracked": "6,784",
+      "Servers tracked": "6,785",
       "Player records": "44.4K",
       "Skins archived": "127K",
       "Capes archived": "10.1K"
@@ -40,17 +40,17 @@
       "Server listings": "1,349",
       "Bot listings": "4,772",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "82.8K"
+      "Unique visitors": "86.7K"
     },
     "justanime": {
       "Anime and manga titles": "165K",
       "Character records": "183K",
-      "Airing schedule entries": "2,385"
+      "Airing schedule entries": "2,388"
     },
     "shroudly": {
-      "Downloads": "179,026",
-      "Running right now": "2,342",
-      "GitHub stars": "630"
+      "Downloads": "184,340",
+      "Running right now": "2,248",
+      "GitHub stars": "632"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -59,15 +59,15 @@
     },
     "github": {
       "Stars": "3.4K",
-      "Discord-Bot-Website stars": "330",
+      "Discord-Bot-Website stars": "329",
       "discordjs-14-slash-and-prefix-command-bot stars": "18",
       "discordJS-V14 stars": "58",
       "Framer-Potfolio-Website stars": "7",
       "MusicBot stars": "1.3K",
-      "Personal-Website stars": "282",
+      "Personal-Website stars": "284",
       "Seo-Promt-Master stars": "610",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "630",
+      "Shroudly stars": "632",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142"
     }
