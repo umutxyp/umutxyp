@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "53.1K",
+      "servers": "53.2K",
       "titles": "165K",
-      "downloads": "199,895",
-      "Shroudly downloads": "200K",
+      "downloads": "200,841",
+      "Shroudly downloads": "201K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -21,13 +21,13 @@
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "52.1K",
+      "Discord servers": "52.2K",
       "Discord users": "3.3M",
-      "Playing right now": "81"
+      "Playing right now": "82"
     },
     "sylon": {
       "Discord servers": "1,000",
-      "Discord users": "531K",
+      "Discord users": "532K",
       "Uptime": "99.9%"
     },
     "mcstat": {
@@ -37,20 +37,20 @@
       "Capes archived": "10.2K"
     },
     "justdiscord": {
-      "Server listings": "1,351",
+      "Server listings": "1,343",
       "Bot listings": "4,772",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "107K"
+      "Unique visitors": "14.2K"
     },
     "justanime": {
       "Anime and manga titles": "165K",
       "Character records": "183K",
-      "Airing schedule entries": "2,409"
+      "Airing schedule entries": "2,416"
     },
     "shroudly": {
-      "Downloads": "199,895",
-      "Running right now": "1,869",
-      "GitHub stars": "655"
+      "Downloads": "202,979",
+      "Running right now": "2,631",
+      "GitHub stars": "660"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -65,9 +65,9 @@
       "Framer-Potfolio-Website stars": "7",
       "MusicBot stars": "1.3K",
       "Personal-Website stars": "284",
-      "Seo-Promt-Master stars": "612",
+      "Seo-Promt-Master stars": "611",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "655",
+      "Shroudly stars": "660",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142"
     }
