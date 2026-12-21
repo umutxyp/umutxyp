@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "54.5K",
+      "servers": "54.7K",
       "titles": "166K",
-      "downloads": "244,619",
-      "Shroudly downloads": "245K",
+      "downloads": "250,216",
+      "Shroudly downloads": "250K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -21,9 +21,10 @@
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "53.4K",
+      "Discord servers": "53.6K",
       "Discord users": "3.3M",
-      "Playing right now": "77"
+      "Playing right now": "77",
+      "Languages": "30"
     },
     "sylon": {
       "Discord servers": "1,100",
@@ -31,26 +32,26 @@
       "Uptime": "99.9%"
     },
     "mcstat": {
-      "Servers tracked": "6,792",
-      "Player records": "44.5K",
+      "Servers tracked": "6,793",
+      "Player records": "44.6K",
       "Skins archived": "130K",
-      "Capes archived": "10.2K"
+      "Capes archived": "10.3K"
     },
     "justdiscord": {
-      "Server listings": "1,345",
-      "Bot listings": "4,778",
+      "Server listings": "1,344",
+      "Bot listings": "4,777",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "8.9K"
+      "Unique visitors": "9.5K"
     },
     "justanime": {
       "Anime and manga titles": "166K",
       "Character records": "183K",
-      "Airing schedule entries": "2,539"
+      "Airing schedule entries": "2,559"
     },
     "shroudly": {
-      "Downloads": "244,571",
-      "Running right now": "2,106",
-      "GitHub stars": "677"
+      "Downloads": "250,174",
+      "Running right now": "1,745",
+      "GitHub stars": "682"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -67,10 +68,11 @@
       "Personal-Website stars": "283",
       "Seo-Promt-Master stars": "610",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "677",
+      "Shroudly stars": "682",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142",
-      "beatra-player stars": "1"
+      "beatra-player stars": "58",
+      "homebrew-tap stars": "0"
     }
   }
 }
