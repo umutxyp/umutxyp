@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "54.8K",
+      "servers": "55K",
       "titles": "166K",
-      "downloads": "255,730",
-      "Shroudly downloads": "256K",
+      "downloads": "262,561",
+      "Shroudly downloads": "263K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
     "about": {
       "Products live": "9",
-      "Discord users reached": "3.9M",
+      "Discord users reached": "3.7M",
       "Oldest account we own": "2020",
       "Company incorporated": "2025",
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "53.7K",
-      "Discord users": "3.3M",
+      "Discord servers": "53.9K",
+      "Discord users": "3.2M",
       "Playing right now": "77",
       "Languages": "30"
     },
     "sylon": {
       "Discord servers": "1,100",
-      "Discord users": "547K",
+      "Discord users": "502K",
       "Uptime": "99.9%"
     },
     "mcstat": {
@@ -38,20 +38,20 @@
       "Capes archived": "10.3K"
     },
     "justdiscord": {
-      "Server listings": "1,347",
+      "Server listings": "1,346",
       "Bot listings": "4,778",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "10.2K"
+      "Unique visitors": "10.6K"
     },
     "justanime": {
       "Anime and manga titles": "166K",
       "Character records": "183K",
-      "Airing schedule entries": "2,573"
+      "Airing schedule entries": "2,582"
     },
     "shroudly": {
-      "Downloads": "255,629",
-      "Running right now": "1,638",
-      "GitHub stars": "684"
+      "Downloads": "262,451",
+      "Running right now": "1,620",
+      "GitHub stars": "685"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -66,12 +66,12 @@
       "Framer-Potfolio-Website stars": "7",
       "MusicBot stars": "1.3K",
       "Personal-Website stars": "282",
-      "Seo-Promt-Master stars": "612",
+      "Seo-Promt-Master stars": "611",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "684",
+      "Shroudly stars": "685",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142",
-      "beatra-player stars": "58",
+      "beatra-player stars": "60",
       "homebrew-tap stars": "0"
     }
   }
