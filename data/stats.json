@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "56.2K",
+      "servers": "56.4K",
       "titles": "166K",
-      "downloads": "328,220",
-      "Shroudly downloads": "328K",
+      "downloads": "334,072",
+      "Shroudly downloads": "334K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -21,7 +21,7 @@
       "Building software since": "2020"
     },
     "beatra": {
-      "Discord servers": "55K",
+      "Discord servers": "55.2K",
       "Discord users": "3.3M",
       "Playing right now": "77",
       "Languages": "30"
@@ -34,24 +34,24 @@
     "mcstat": {
       "Servers tracked": "6,802",
       "Player records": "44.7K",
-      "Skins archived": "131K",
+      "Skins archived": "132K",
       "Capes archived": "10.3K"
     },
     "justdiscord": {
-      "Server listings": "1,348",
-      "Bot listings": "4,781",
+      "Server listings": "1,352",
+      "Bot listings": "4,780",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "12.3K"
+      "Unique visitors": "10.2K"
     },
     "justanime": {
       "Anime and manga titles": "166K",
       "Character records": "184K",
-      "Airing schedule entries": "2,698"
+      "Airing schedule entries": "2,707"
     },
     "shroudly": {
-      "Downloads": "328,220",
-      "Running right now": "2,161",
-      "GitHub stars": "697"
+      "Downloads": "334,037",
+      "Running right now": "1,905",
+      "GitHub stars": "699"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -68,7 +68,7 @@
       "Personal-Website stars": "284",
       "Seo-Promt-Master stars": "619",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "697",
+      "Shroudly stars": "699",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142",
       "beatra-player stars": "60",
