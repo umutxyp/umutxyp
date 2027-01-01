@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "pages": {
     "home": {
       "Products live": "7",
       "Discord servers": "45.2K",
       "Discord users reached": "3.3M",
       "Minecraft players": "43.9K",
-      "servers": "56.6K",
+      "servers": "56.8K",
       "titles": "166K",
-      "downloads": "338,744",
-      "Shroudly downloads": "339K",
+      "downloads": "343,509",
+      "Shroudly downloads": "344K",
       "Our oldest bot goes live": "2020",
       "Building software since": "2020"
     },
@@ -28,7 +28,7 @@
     },
     "sylon": {
       "Discord servers": "1,200",
-      "Discord users": "515K",
+      "Discord users": "516K",
       "Uptime": "99.9%"
     },
     "mcstat": {
@@ -39,19 +39,19 @@
     },
     "justdiscord": {
       "Server listings": "1,351",
-      "Bot listings": "4,781",
+      "Bot listings": "4,782",
       "Emojis and stickers": "96.9K",
-      "Unique visitors": "7.3K"
+      "Unique visitors": "6.9K"
     },
     "justanime": {
       "Anime and manga titles": "166K",
       "Character records": "184K",
-      "Airing schedule entries": "2,719"
+      "Airing schedule entries": "2,745"
     },
     "shroudly": {
-      "Downloads": "338,744",
-      "Running right now": "2,203",
-      "GitHub stars": "702"
+      "Downloads": "343,421",
+      "Running right now": "2,569",
+      "GitHub stars": "704"
     },
     "vanigo": {
       "Places on the map": "66M",
@@ -59,8 +59,8 @@
       "Languages": "30"
     },
     "github": {
-      "Stars": "3.4K",
-      "Discord-Bot-Website stars": "327",
+      "Stars": "3.5K",
+      "Discord-Bot-Website stars": "328",
       "discordjs-14-slash-and-prefix-command-bot stars": "18",
       "discordJS-V14 stars": "58",
       "Framer-Potfolio-Website stars": "7",
@@ -68,7 +68,7 @@
       "Personal-Website stars": "284",
       "Seo-Promt-Master stars": "619",
       "Shopier-Nodejs-Integration-and-Website stars": "2",
-      "Shroudly stars": "702",
+      "Shroudly stars": "704",
       "umutxyp stars": "1",
       "v14-discord-bot stars": "142",
       "beatra-player stars": "59",
