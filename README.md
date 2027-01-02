@@ -8,7 +8,6 @@
 <a href="https://youtube.com/@umutxyp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/youtube.svg"><img height="38" src="./assets/light/links/youtube.svg" alt="YouTube"></picture></a>
 <a href="https://instagram.com/umutxyp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/instagram.svg"><img height="38" src="./assets/light/links/instagram.svg" alt="Instagram"></picture></a>
 <a href="https://tiktok.com/@umutxyp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/tiktok.svg"><img height="38" src="./assets/light/links/tiktok.svg" alt="TikTok"></picture></a>
-<a href="https://t.me/umutxyp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/telegram.svg"><img height="38" src="./assets/light/links/telegram.svg" alt="Telegram"></picture></a>
 <a href="https://twitter.com/devbayraktar"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/x.svg"><img height="38" src="./assets/light/links/x.svg" alt="X"></picture></a>
 <a href="https://facebook.com/umutxyp"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/facebook.svg"><img height="38" src="./assets/light/links/facebook.svg" alt="Facebook"></picture></a>
 <a href="mailto:umutbayraktar55@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/dark/links/email.svg"><img height="38" src="./assets/light/links/email.svg" alt="Email"></picture></a>

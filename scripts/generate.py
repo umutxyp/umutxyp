@@ -46,7 +46,6 @@ LINKS = [
     ("youtube", "youtube"),
     ("instagram", "instagram"),
     ("tiktok", "tiktok"),
-    ("telegram", "telegram"),
     ("x", "x"),
     ("facebook", "facebook"),
     ("email", "email"),
