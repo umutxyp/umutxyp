@@ -53,7 +53,8 @@ LINKS = [
 ]
 
 # Logos that are a pale mark on nothing: the tile they sit on in their own product.
-LOGO_TILE = {"dotrai": "#0d0d0f", "justanime": "#15131d"}
+# (None now: every logo in assets/logos is its product's own app tile.)
+LOGO_TILE = {}
 
 # *…* is written heavier and gets a marker swipe; {products} is the studio's list below.
 ABOUT = ("I'm *Umut* — full-stack developer, AI systems researcher and content creator with 6+ years of building "
@@ -763,7 +764,7 @@ def studio():
     def draw(ink):
         p = ink.p
         ink.box(14, TOP, W - 30, H - TOP - 16, 26, at=0, dur=1.6, width=2.8)
-        ink.logo("codeshare", 54, TOP + 42, 62, .4, ring=False, ratio=120 / 128)
+        ink.logo("codeshare", 54, TOP + 42, 62, .4, ring=False)
         ink.text(BOLD, s["title"], 132, TOP + 76, 44, .45)
         w = ink.text(BOLD, s["url"], 134, TOP + 110, 23, .55, p["accent"])
         ink.text(TEXT, "·  " + s["tag"], 134 + w + 14, TOP + 110, 23, .6, p["soft"])
